@@ -2,6 +2,28 @@
 
 A tour application built with a RESTful backend API. The backend handles tour management (pricing, duration, scheduling), user-generated reviews with star ratings, secure authentication (JWT + password reset via email), role-based access control, and rate limiting for brute force protection.
 
+## Tech Stack
+
+### Core
+- **JavaScript** (ES6+)
+- **Node.js** → Runtime
+- **Express.js** → Web framework
+- **MongoDB** → NoSQL database
+- **Mongoose** → ODM for MongoDB
+
+### Authentication & Security
+- **JWT** (JSON Web Tokens) → Authentication
+- **bcrypt** → Password hashing
+- **cookie-parser** → Parse & manage HTTP cookies
+- **helmet** → HTTP security headers
+- **express-rate-limit** → Brute-force & abuse protection
+
+
+### Development & Tools
+- **Nodemon** → Auto-restart during dev
+- **Validator.js** → Input validation
+- **dotenv** → Loads .env variables
+
 
 ## API Endpoints Overview
 
@@ -67,27 +89,3 @@ Key fields:
 - role (RBAC: user / guide / lead-guide / admin)
 - active (soft delete)
 - passwordResetToken & passwordResetExpires
-
-
-
-## Tech Stack
-
-### Core
-- **JavaScript** (ES6+)
-- **Node.js** → Runtime
-- **Express.js** → Web framework
-- **MongoDB** → NoSQL database
-- **Mongoose** → ODM for MongoDB
-
-### Authentication & Security
-- **JWT** (JSON Web Tokens) → Authentication
-- **bcrypt** → Password hashing
-- **cookie-parser** → Parse & manage HTTP cookies
-- **helmet** → HTTP security headers
-- **express-rate-limit** → Brute-force & abuse protection
-
-
-### Development & Tools
-- **Nodemon** → Auto-restart during dev
-- **Validator.js** → Input validation
-- **dotenv** → Loads .env variables
